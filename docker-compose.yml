@@ -1,0 +1,9 @@
+services:
+  yt-mp3:
+    build: .
+    container_name: yt-mp3
+    ports:
+      - "5055:5055"
+    volumes:
+      - ./downloads:/app/downloads
+    restart: unless-stopped
